@@ -11,7 +11,9 @@ class UFinder(Extension):
     def __init__(self):
         super().__init__()
         self.subscribe(KeywordQueryEvent, KeywordQueryEventListener())
-        self.home = os.path.expanduser("~")
+        self.home = os.path.abspath(
+            os.path.expanduser(os.environ.get("UFINDER_HOME", "~"))
+        )
         self.extension_dir = os.path.dirname(os.path.realpath(__file__))
         self.engine = SearchEngine(self.home)
         self.translator = Translator(self.extension_dir)
@@ -45,4 +47,8 @@ class KeywordQueryEventListener(EventListener):
         return RenderResultListAction(items)
 
 if __name__ == "__main__":
-    UFinder().run()
+    extension = UFinder()
+    try:
+        extension.run()
+    finally:
+        extension.engine.close()

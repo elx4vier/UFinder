@@ -1,6 +1,6 @@
-# 🔍 UFinder for Ulauncher
+# 🔍 UFinder Optimized for Ulauncher
 
-**UFinder** is an ultra-fast file search extension for Ulauncher. It indexes your Home folder in the background, allowing you to find documents, images, folders, and system files instantly — without freezing the interface.
+**UFinder Optimized** is a fork of Xavier's UFinder extension for Ulauncher. This fork is maintained and improved by **Shivam Verma**, with a focus on cached search, lower background CPU use, and responsive file indexing.
 
 ![demo gif](images/UFinder.gif)
 
@@ -8,7 +8,8 @@
 
 ## ✨ Features
 
-- ⚡ **Real-time search**: Intelligent indexing that doesn't consume your CPU
+- ⚡ **Cached search**: Loads the last valid index immediately and updates changed paths as they change
+- 🔋 **Low background activity**: Uses Linux filesystem notifications, with periodic scanning as a fallback
 - 📂 **System Folders Recognition**: Custom icons and descriptions for Desktop, Downloads, Documents, etc.
 - 🌍 **Internationalization (i18n)**: Automatic support for English, Portuguese, Spanish, German, French, and Russian
 - 🖼️ **Icon Previews**: Specific icons for PDFs, Images, Music, Videos, and Spreadsheets
@@ -18,12 +19,9 @@
 
 ## 🚀 Installation
 
-1. Open Ulauncher Preferences
-2. Go to **Extensions → Add extension**
-3. Paste the repository URL:
-   ```
-   https://github.com/elx4vier/ufinder
-   ```
+1. Open Ulauncher Preferences.
+2. Go to **Extensions → Add extension**.
+3. Enter the GitHub URL for this fork.
 
 ---
 
@@ -39,4 +37,5 @@ After installing, you can customize the extension in the preferences:
 ---
 
 - Icons from the Papirus Icon Theme
-- Developed by **Xavier**
+- Original UFinder developed by **Xavier**.
+- This optimized fork maintained by **Shivam Verma**.
